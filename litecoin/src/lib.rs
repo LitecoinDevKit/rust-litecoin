@@ -109,6 +109,7 @@ pub mod merkle_tree;
 pub mod network;
 pub mod policy;
 pub mod pow;
+pub mod mweb_descriptor;
 pub mod psbt;
 pub mod sign_message;
 pub mod taproot;
